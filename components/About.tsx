@@ -5,7 +5,7 @@ const About: React.FC = () => {
     { label: 'Full Name', value: 'Milon Ahmed' },
     { label: 'City', value: 'Rangpur, Bangladesh' },
     { label: 'Age', value: '20 Years Old' },
-    { label: 'Email', value: 'dmrakibulhassan@gmail.com' },
+    { label: 'Email', value: 'kmdmilon221@gmail.com' },
     { label: 'Nationality', value: 'Bangladeshi' },
     { label: 'Specialization', value: 'YouTube Promotion & SEO' },
   ];
